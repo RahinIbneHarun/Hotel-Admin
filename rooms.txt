@@ -1,0 +1,3 @@
+Room Number: 403, Price: 10000, Customer: amin, AC Type: ac
+Room Number: 304, Price: 200000, Customer: no, AC Type: ac
+Room Number: 5007, Price: 2000, Customer: 3, AC Type: ac
